@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="Author" content="Бузинська Оксана Василівна">
+<meta name="Description" content="Каталог комп'ютерів фірми ТехноСвіт">
+<meta name="Keywords" content="каталог, комп'ютери, процесор, відеокарта">
+<title>Каталог комп'ютерів</title>
+<link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+<div id="page">
+
+  <header id="header">
+    <div class="top-row">
+      <div class="logo-box">
+        <div class="logo-inner"><h1>Каталог комп'ютерів «ТехноСвіт»</h1></div>
+      </div>
+    </div>
+    <div class="nav-box">
+      <div class="menu">
+        <a href="index.html">Автор</a>
+        <a href="company.html">Про фірму</a>
+        <a href="catalog.html">Каталог</a>
+        <a href="news.html">Новини</a>
+      </div>
+    </div>
+  </header>
+
+  <div id="main">
+    <div class="content">
+      <div class="block left-box">
+        <div class="inner">
+
+<a href="company.html">
+<img src="logo.svg" alt="Логотип ТехноСвіт" width="300" hspace="10" vspace="10" ismap usemap="#catmap">
+</a>
+<map name="catmap" id="catmap">
+  <area shape="rect" coords="0,0,150,120" href="index.html" alt="Автор">
+  <area shape="rect" coords="150,0,300,120" href="news.html" alt="Новини">
+</map>
+
+<p>
+Тут наведено моделі, які пропонує фірма. Ціни — у гривнях за курсом
+<abbr title="Національний банк України" id="nbu">НБУ</abbr>.
+Опис характеристик взято з <cite lang="uk" class="src">прайс-листа постачальника</cite>.
+</p>
+
+<p>
+<dfn id="cpu" title="Центральний процесор">Процесор</dfn> — головний обчислювальний пристрій комп'ютера;
+його швидкодію характеризує тактова частота.
+</p>
+
+<p>
+Девіз фірми: <q title="Слоган" id="slogan" class="quote">Потужність, яку можна дозволити</q>.
+</p>
+
+<p>
+Новинка <span class="badge">NEW</span> модель
+<img class="icon" src="icon.svg" alt="" width="20" height="20"> Gamer X вже в продажу.
+</p>
+
+<h4 class="runin">Увага.</h4>
+<p class="note">Наявність моделей уточнюйте за телефоном.</p>
+
+<h2>Фотографії моделей</h2>
+<div class="gallery">
+  <div class="card"><img class="photo" src="pc-office.svg" alt="Office One" width="140" height="110"><div class="cap">Office One</div></div>
+  <div class="card"><img class="photo" src="pc-home.svg" alt="Home Pro" width="140" height="110"><div class="cap">Home Pro</div></div>
+  <div class="card"><img class="photo" src="pc-gamer.svg" alt="Gamer X" width="140" height="110"><div class="cap">Gamer X</div></div>
+  <div class="card"><img class="photo" src="pc-studio.svg" alt="Studio Max" width="140" height="110"><div class="cap">Studio Max</div></div>
+</div>
+
+<h2>Таблиця моделей</h2>
+<div class="table-wrap">
+<table class="models">
+  <colgroup>
+    <col class="c-name">
+    <col class="c-vendor">
+    <col class="c-num">
+    <col class="c-gpu">
+    <col class="c-num">
+    <col class="c-sound">
+    <col class="c-num">
+  </colgroup>
+  <tr>
+    <th>Назва комп'ютера</th>
+    <th>Виробник процесора</th>
+    <th>Тактова частота, ГГц</th>
+    <th>Відеокарта</th>
+    <th>Оперативна пам'ять, ГБ</th>
+    <th>Звукова карта</th>
+    <th>Обсяг вінчестера, ГБ</th>
+  </tr>
+  <tr>
+    <td>Office One</td><td>Intel</td><td class="num hw">3.2</td><td>Intel UHD 730</td><td class="num hw">8</td><td>Realtek ALC897</td><td class="num hw">512</td>
+  </tr>
+  <tr>
+    <td>Home Pro</td><td>AMD</td><td class="num hw">3.8</td><td>NVIDIA GTX 1650</td><td class="num hw">16</td><td>Realtek ALC1220</td><td class="num hw">1000</td>
+  </tr>
+  <tr>
+    <td>Gamer X</td><td>Intel</td><td class="num hw">4.5</td><td>NVIDIA RTX 4060</td><td class="num hw">32</td><td>Creative Sound Blaster</td><td class="num hw">2000</td>
+  </tr>
+  <tr>
+    <td>Studio Max</td><td>AMD</td><td class="num hw">4.2</td><td>AMD Radeon RX 7600</td><td class="num hw">64</td><td>ASUS Xonar</td><td class="num hw">4000</td>
+  </tr>
+</table>
+</div>
+
+<h2>Форма замовлення</h2>
+<form action="#" method="post">
+  <div class="field">
+    <label for="f-name">Назва комп'ютера:</label>
+    <input type="text" id="f-name" name="name">
+    <span class="hint">Наприклад: Gamer X</span>
+  </div>
+  <div class="field">
+    <label for="f-cpu">Виробник процесора:</label>
+    <select id="f-cpu" name="cpu"><option>Intel</option><option>AMD</option></select>
+  </div>
+  <div class="field">
+    <label for="f-freq">Тактова частота (ГГц):</label>
+    <input type="text" id="f-freq" name="freq" pattern="[0-9]+([.,][0-9]+)?">
+    <span class="hint">Число, наприклад 3.8</span>
+  </div>
+  <div class="field">
+    <label for="f-gpu">Відеокарта:</label>
+    <input type="text" id="f-gpu" name="gpu">
+    <span class="hint">Наприклад: RTX 4060</span>
+  </div>
+  <div class="field">
+    <label for="f-ram">Обсяг оперативної пам'яті (ГБ):</label>
+    <input type="text" id="f-ram" name="ram" pattern="[0-9]+">
+    <span class="hint">Ціле число</span>
+  </div>
+  <div class="field">
+    <label for="f-sound">Звукова карта:</label>
+    <input type="text" id="f-sound" name="sound">
+    <span class="hint">Наприклад: Realtek ALC1220</span>
+  </div>
+  <div class="field">
+    <label for="f-hdd">Обсяг вінчестера (ГБ):</label>
+    <input type="text" id="f-hdd" name="hdd" pattern="[0-9]+">
+    <span class="hint">Ціле число</span>
+  </div>
+  <div class="field">
+    <input type="checkbox" id="c-delivery" name="delivery"><label for="c-delivery">Потрібна доставка</label>
+  </div>
+  <div class="field">
+    <input type="checkbox" id="c-assembly" name="assembly"><label for="c-assembly">Збірка на замовлення</label>
+  </div>
+  <div class="field">
+    <input type="submit" value="Замовити">
+  </div>
+</form>
+
+<h2>Приклад специфікації</h2>
+<pre lang="uk" class="spec">
+Модель:   Gamer X
+Процесор: Intel, 4.5 ГГц
+ОЗП:      32 ГБ
+Диск:     2000 ГБ
+Відеокарта: NVIDIA RTX 4060
+Звукова карта: Creative Sound Blaster
+</pre>
+
+<p>Приклад команди перевірки системи:</p>
+<code class="cmd" lang="en">systeminfo | findstr /C:"Total Physical Memory"</code>
+
+        </div>
+      </div>
+    </div>
+
+    <aside class="sidebar">
+      <div class="block right-box">
+        <div class="inner">
+          <h2>Контакти</h2>
+          <address style="font-style:italic" dir="ltr">
+          ТехноСвіт, м. Івано-Франківськ, вул. Навчальна, 1<br>
+          Тел. (0342) 00-00-00<br>
+          <a href="mailto:sale@technosvit.example">sale@technosvit.example</a>
+          </address>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <footer id="footer">
+    <div class="inner">
+      <p><small>© ТехноСвіт (навчальний проєкт). Автор: Бузинська Оксана Василівна.</small></p>
+    </div>
+  </footer>
+
+</div>
+</body>
+</html>
